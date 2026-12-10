@@ -1,0 +1,245 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RETRO PLAYER — Album Details</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'slate-blue': '#829EAB',
+        'dark-blue-grey': '#354B57',
+        'warm-ivory': '#F3F0E5',
+        'cream': '#E9E4D6',
+        'charcoal': '#25313A',
+        'orange-red': '#CF563E',
+        'steel-grey': '#AABBC0',
+        'dark-accent': '#263D49',
+        'success': '#2E6F5E',
+        'on-success': '#F3F0E5',
+        'warning': '#B86B21',
+        'on-warning': '#151414',
+        'error': '#B53D2A',
+        'on-error': '#F3F0E5',
+        'light-primary': '#B5412A',
+        'light-on-primary': '#F3F0E5',
+        'light-secondary': '#354B57',
+        'light-on-secondary': '#F3F0E5',
+        'light-surface': '#F3F0E5',
+        'light-on-surface': '#25313A',
+        'light-surface-container': '#E9E4D6',
+        'light-on-surface-container': '#25313A',
+        'light-surface-panel': '#829EAB',
+        'light-on-surface-panel': '#25313A',
+        'light-outline': '#25313A',
+        'light-outline-muted': '#354B57',
+        'dark-primary': '#CF563E',
+        'dark-on-primary': '#0E1216',
+        'dark-secondary': '#829EAB',
+        'dark-on-secondary': '#25313A',
+        'dark-surface': '#25313A',
+        'dark-on-surface': '#F3F0E5',
+        'dark-surface-container': '#263D49',
+        'dark-on-surface-container': '#F3F0E5',
+        'dark-surface-panel': '#354B57',
+        'dark-on-surface-panel': '#F3F0E5',
+        'dark-outline': '#AABBC0',
+        'dark-outline-muted': '#829EAB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'key-press': '80ms',
+        'switch-toggle': '120ms',
+        'sheet-enter': '220ms',
+      },
+      transitionDelay: {
+        'key-press': '0ms',
+        'switch-toggle': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'key-press': 'ease-out',
+        'switch-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600;700&amp;family=Wix+Madefor+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-ivory text-charcoal font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-warm-ivory flex flex-col relative pb-[148px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Android Status Bar -->
+    <div class="flex items-center justify-between px-4 pt-2 pb-1 bg-warm-ivory">
+      <span class="font-mono text-label-sm text-charcoal tabular-nums" data-design-text-token="label-sm">09:41</span>
+      <div class="flex items-center gap-1.5 text-charcoal">
+        <span class="material-symbols-outlined text-[15px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[15px]">wifi</span>
+        <span class="material-symbols-outlined text-[15px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Contextual Header -->
+    <header class="flex items-center justify-between px-4 py-3 border-b-2 border-charcoal bg-warm-ivory sticky top-0 z-20">
+      <a href="../home/Home.html" aria-label="Back" class="w-10 h-10 bg-cream border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+      </a>
+      <span class="font-mono text-label-sm text-dark-blue-grey uppercase" data-design-text-token="label-sm">ALBUM · LOCAL FLAC</span>
+      <button type="button" aria-label="More options" class="w-10 h-10 bg-cream border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]">more_vert</span>
+      </button>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg px-4 pt-4">
+
+      <!-- Album Hero Card -->
+      <section class="bg-cream border-2 border-charcoal rounded-xl p-4 shadow-[0_4px_0_#25313A]">
+        <div class="w-48 h-48 mx-auto border-2 border-charcoal rounded-lg overflow-hidden mb-4 bg-steel-grey">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC3U4uuDq7OYnHG4MD-0IezbabOR6RZLkH_jSFdBvxUbUFBn3BMGLmUpRtYZq4wGMEVGmTgSwvX9s-4rqnXuObNwr6ENBmMS_Dz5AylU6_OxyifwBQHpXsgsTRnUjye0I80mEzIq3o5bQrZ8krrY-_bWb3ihjobfGvUrpbYfMUd2cPdhovL3vKyyGz1Dwp2QawHHAVM1PloSCNJ7SKADwti5MjfDFGDYhjd2vE1VcpMPyXIcEvjomB_2769oA" alt="Analog Sunset" class="w-full h-full object-cover">
+        </div>
+        <div class="text-center">
+          <h1 class="font-headline text-headline-lg text-charcoal" data-design-text-token="headline-lg">Analog Sunset</h1>
+          <a href="../artist-details/ArtistDetails.html" class="font-title text-title-md text-dark-blue-grey underline mt-0.5 inline-block" data-design-text-token="title-md">Kaito &amp; The Tapeheads</a>
+          <p class="font-mono text-label-sm text-dark-blue-grey mt-1.5 tabular-nums" data-design-text-token="label-sm">2024 · 11 TRACKS · 46:12</p>
+        </div>
+
+        <!-- Primary Action Row -->
+        <div class="grid grid-cols-3 gap-2 mt-4">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center justify-center gap-1.5 py-2.5 bg-light-primary text-light-on-primary border-2 border-charcoal rounded-DEFAULT shadow-[0_3px_0_#25313A]">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Play</span>
+          </a>
+          <button type="button" class="flex items-center justify-center gap-1.5 py-2.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT shadow-[0_3px_0_#25313A]">
+            <span class="material-symbols-outlined text-[18px]">shuffle</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Shuffle</span>
+          </button>
+          <button type="button" class="flex items-center justify-center gap-1.5 py-2.5 bg-slate-blue text-charcoal border-2 border-charcoal rounded-DEFAULT shadow-[0_3px_0_#25313A]">
+            <span class="material-symbols-outlined text-[18px]">library_add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Saved</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Track Listing -->
+      <section>
+        <h2 class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">TRACKLIST</h2>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-3 px-3 py-2.5 bg-slate-blue">
+            <span class="font-mono text-label-sm text-charcoal w-5 tabular-nums" data-design-text-token="label-sm">01</span>
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Midnight Transistor</p>
+              <p class="font-body text-body-sm text-charcoal truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+            </div>
+            <span class="font-mono text-label-sm text-charcoal tabular-nums" data-design-text-token="label-sm">04:18</span>
+            <span class="material-symbols-outlined text-[18px] text-charcoal">more_vert</span>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-3 px-3 py-2.5">
+            <span class="font-mono text-label-sm text-dark-blue-grey w-5 tabular-nums" data-design-text-token="label-sm">02</span>
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Rotary Dial 1979</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+            </div>
+            <span class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">03:45</span>
+            <span class="material-symbols-outlined text-[18px] text-dark-blue-grey">more_vert</span>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-3 px-3 py-2.5">
+            <span class="font-mono text-label-sm text-dark-blue-grey w-5 tabular-nums" data-design-text-token="label-sm">03</span>
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Slate Blue Horizon</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+            </div>
+            <span class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">05:02</span>
+            <span class="material-symbols-outlined text-[18px] text-dark-blue-grey">more_vert</span>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-3 px-3 py-2.5">
+            <span class="font-mono text-label-sm text-dark-blue-grey w-5 tabular-nums" data-design-text-token="label-sm">04</span>
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Ceramic Tonearm</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+            </div>
+            <span class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">04:11</span>
+            <span class="material-symbols-outlined text-[18px] text-dark-blue-grey">more_vert</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Persistent Mini-Player + Bottom Navigation -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30">
+      <div class="bg-dark-blue-grey text-warm-ivory border-t-2 border-charcoal relative">
+        <div class="h-1 w-full bg-dark-accent"><div class="h-full w-3/5 bg-orange-red"></div></div>
+        <div class="flex items-center justify-between px-3 py-2 gap-2.5">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-2.5 flex-1 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC3U4uuDq7OYnHG4MD-0IezbabOR6RZLkH_jSFdBvxUbUFBn3BMGLmUpRtYZq4wGMEVGmTgSwvX9s-4rqnXuObNwr6ENBmMS_Dz5AylU6_OxyifwBQHpXsgsTRnUjye0I80mEzIq3o5bQrZ8krrY-_bWb3ihjobfGvUrpbYfMUd2cPdhovL3vKyyGz1Dwp2QawHHAVM1PloSCNJ7SKADwti5MjfDFGDYhjd2vE1VcpMPyXIcEvjomB_2769oA" alt="Midnight Transistor" class="w-11 h-11 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-warm-ivory truncate" data-design-text-token="title-md">Midnight Transistor</p>
+              <p class="font-body text-body-sm text-steel-grey truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+            </div>
+          </a>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" aria-label="Pause" class="w-10 h-10 bg-light-primary text-light-on-primary border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+            </button>
+            <button type="button" aria-label="Next track" class="w-10 h-10 bg-cream text-charcoal border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]">skip_next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="Primary" class="bg-cream border-t-2 border-charcoal px-2 py-2 grid grid-cols-4 gap-1.5">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center py-1.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT"><span class="material-symbols-outlined text-[20px]">home</span><span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Home</span></a>
+        <a href="../explore/Explore.html" class="flex flex-col items-center justify-center py-1.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT"><span class="material-symbols-outlined text-[20px]">explore</span><span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Explore</span></a>
+        <a href="../search/Search.html" class="flex flex-col items-center justify-center py-1.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT"><span class="material-symbols-outlined text-[20px]">search</span><span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Search</span></a>
+        <a href="../library/Library.html" class="flex flex-col items-center justify-center py-1.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT"><span class="material-symbols-outlined text-[20px]">library_music</span><span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Library</span></a>
+      </nav>
+    </div>
+
+  </div>
+
+
+</body></html>

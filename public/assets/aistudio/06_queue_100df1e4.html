@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RETRO PLAYER — Queue</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'slate-blue': '#829EAB',
+        'dark-blue-grey': '#354B57',
+        'warm-ivory': '#F3F0E5',
+        'cream': '#E9E4D6',
+        'charcoal': '#25313A',
+        'orange-red': '#CF563E',
+        'steel-grey': '#AABBC0',
+        'dark-accent': '#263D49',
+        'success': '#2E6F5E',
+        'on-success': '#F3F0E5',
+        'warning': '#B86B21',
+        'on-warning': '#151414',
+        'error': '#B53D2A',
+        'on-error': '#F3F0E5',
+        'light-primary': '#B5412A',
+        'light-on-primary': '#F3F0E5',
+        'light-secondary': '#354B57',
+        'light-on-secondary': '#F3F0E5',
+        'light-surface': '#F3F0E5',
+        'light-on-surface': '#25313A',
+        'light-surface-container': '#E9E4D6',
+        'light-on-surface-container': '#25313A',
+        'light-surface-panel': '#829EAB',
+        'light-on-surface-panel': '#25313A',
+        'light-outline': '#25313A',
+        'light-outline-muted': '#354B57',
+        'dark-primary': '#CF563E',
+        'dark-on-primary': '#0E1216',
+        'dark-secondary': '#829EAB',
+        'dark-on-secondary': '#25313A',
+        'dark-surface': '#25313A',
+        'dark-on-surface': '#F3F0E5',
+        'dark-surface-container': '#263D49',
+        'dark-on-surface-container': '#F3F0E5',
+        'dark-surface-panel': '#354B57',
+        'dark-on-surface-panel': '#F3F0E5',
+        'dark-outline': '#AABBC0',
+        'dark-outline-muted': '#829EAB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'key-press': '80ms',
+        'switch-toggle': '120ms',
+        'sheet-enter': '220ms',
+      },
+      transitionDelay: {
+        'key-press': '0ms',
+        'switch-toggle': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'key-press': 'ease-out',
+        'switch-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600;700&amp;family=Wix+Madefor+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-ivory text-charcoal font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-warm-ivory flex flex-col pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Android Status Bar -->
+    <div class="flex items-center justify-between px-4 pt-2 pb-1 bg-warm-ivory">
+      <span class="font-mono text-label-sm text-charcoal tabular-nums" data-design-text-token="label-sm">09:41</span>
+      <div class="flex items-center gap-1.5 text-charcoal">
+        <span class="material-symbols-outlined text-[15px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[15px]">wifi</span>
+        <span class="material-symbols-outlined text-[15px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Contextual Header -->
+    <header class="flex items-center justify-between px-4 py-3 border-b-2 border-charcoal bg-warm-ivory sticky top-0 z-20">
+      <a href="../now-playing/NowPlaying.html" aria-label="Back to Now Playing" class="w-10 h-10 bg-cream border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+      </a>
+      <h1 class="font-headline text-headline-md text-charcoal" data-design-text-token="headline-md">Playback Queue</h1>
+      <button type="button" class="px-3 py-1.5 bg-cream border-2 border-charcoal rounded-DEFAULT font-mono text-label-sm text-charcoal shadow-[0_2px_0_#25313A]" data-design-text-token="label-sm">CLEAR</button>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg px-4 pt-4">
+
+      <!-- Queue Action Bar -->
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" class="flex items-center justify-center gap-2 py-2.5 bg-cream border-2 border-charcoal rounded-DEFAULT shadow-[0_3px_0_#25313A]">
+          <span class="material-symbols-outlined text-[18px]">shuffle</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Shuffle Queue</span>
+        </button>
+        <a href="../playlist-details/PlaylistDetails.html" class="flex items-center justify-center gap-2 py-2.5 bg-light-primary text-light-on-primary border-2 border-charcoal rounded-DEFAULT shadow-[0_3px_0_#25313A]">
+          <span class="material-symbols-outlined text-[18px]">playlist_add</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Save Playlist</span>
+        </a>
+      </div>
+
+      <!-- Currently Playing Highlight -->
+      <section>
+        <p class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">NOW PLAYING</p>
+        <a href="../now-playing/NowPlaying.html" class="flex items-center gap-3 p-3 bg-slate-blue border-2 border-charcoal rounded-lg shadow-[0_3px_0_#25313A]">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC3U4uuDq7OYnHG4MD-0IezbabOR6RZLkH_jSFdBvxUbUFBn3BMGLmUpRtYZq4wGMEVGmTgSwvX9s-4rqnXuObNwr6ENBmMS_Dz5AylU6_OxyifwBQHpXsgsTRnUjye0I80mEzIq3o5bQrZ8krrY-_bWb3ihjobfGvUrpbYfMUd2cPdhovL3vKyyGz1Dwp2QawHHAVM1PloSCNJ7SKADwti5MjfDFGDYhjd2vE1VcpMPyXIcEvjomB_2769oA" alt="Midnight Transistor" class="w-12 h-12 rounded-sm border-2 border-charcoal object-cover shrink-0">
+          <div class="flex-1 min-w-0">
+            <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Midnight Transistor</p>
+            <p class="font-body text-body-sm text-charcoal truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+          </div>
+          <span class="px-2 py-0.5 bg-light-primary text-light-on-primary border border-charcoal rounded-sm font-mono text-label-sm" data-design-text-token="label-sm">PLAYING</span>
+        </a>
+      </section>
+
+      <!-- Up Next -->
+      <section>
+        <div class="flex items-center justify-between mb-2">
+          <p class="font-mono text-label-sm text-dark-blue-grey uppercase" data-design-text-token="label-sm">UP NEXT · 4 TRACKS</p>
+          <span class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">17:24 LEFT</span>
+        </div>
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2.5 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <span class="material-symbols-outlined text-dark-blue-grey cursor-grab text-[20px]">drag_indicator</span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbl7DRX00QoqzBRJKuBpi-yIIOiTn_XJQZpNa5ewCuIZs5FjCGoBpwsyQLIWmxtEP9ONOZrRYUdNiDxqAYBTzRKvJ7loj2mXFqeg1Zxskz8vQh5jgtcdZLoTHcSM4RSP8mPGSdLWVAP9g-6T6tYNyIS8u-iWUQfl7CVoapJ4rYNLWvToq-TvWQH26zfM3BGpm4_7mCtZn6VMgahsLP1T9QzlELzcxf6z_xKj7i2brlftWpk3v7TGKfDJnB" alt="Monsoon Harmonium" class="w-11 h-11 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Monsoon Harmonium</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Shafin Collective</p>
+            </div>
+            <button type="button" aria-label="Remove from queue" class="w-8 h-8 bg-warm-ivory border border-charcoal rounded-sm flex items-center justify-center text-charcoal">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2.5 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <span class="material-symbols-outlined text-dark-blue-grey cursor-grab text-[20px]">drag_indicator</span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPSoHhQE7YN1jWCO0oWCxLs79n6oA_0TFDE0H_YciEbqpJVGmRfVhRBVqWNcFqGhhDjefXOsE9bHPe7hHeKRoYFurKUxIQwUzkNqFD-QfMWpG_zZJ0QJXd_RBWXNdcCTqutZuuKtuqQ-UfrFhfBXDasHdb621QKLfoWoTLE5hPLGusu_XgpLvuOrb2MHf9ralpHc374Z78J0znZ83jU8j_SD6DBrFeh7X4Ahcg4_gCwnhnRreCzpWHd32D" alt="Analog Heartbeat" class="w-11 h-11 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Analog Heartbeat</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Nora Vance</p>
+            </div>
+            <button type="button" aria-label="Remove from queue" class="w-8 h-8 bg-warm-ivory border border-charcoal rounded-sm flex items-center justify-center text-charcoal">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2.5 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <span class="material-symbols-outlined text-dark-blue-grey cursor-grab text-[20px]">drag_indicator</span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBK1wKaUIbGLBsyz_Fx5NLSyIEnfI1IQiU0PJjAargqxHY2jYPfsl58XmtwbOJI8RACg3Z5UnQBhFAEeQniN4VhlJsKsUWB1yufDKecoeLWxF4LaMyqFCT9b93jxoIUzQSh1Q6mQW8N9DsYUGLgSBlMVB4uiJHM_CqE0dWsMAENxBgLKC8d6_Qr69ntfs9VRM2NyrMSP9DQCCCsefMoYilFwbA2icovg_UJEWPnjOzLPmTKWk6hLmTQCh4" alt="Brass &amp; Concrete" class="w-11 h-11 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Brass &amp; Concrete</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Miles &amp; Co.</p>
+            </div>
+            <button type="button" aria-label="Remove from queue" class="w-8 h-8 bg-warm-ivory border border-charcoal rounded-sm flex items-center justify-center text-charcoal">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2.5 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <span class="material-symbols-outlined text-dark-blue-grey cursor-grab text-[20px]">drag_indicator</span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqC4DldjqhInsrZ-XZcBzNg6XzyJAmC2nQjfRM-hHccjV4OFFlod6Vv4tLdPw5uM3M_QzXHM8M0UTnDWslv_phuxSr9ZuCVn9xtBd-nzd-kbC4biYbgbVnBJnsmCJJjuvpo5SamO3OXRyxeX0bU9iWURehoOOMNtcaOc2bXHAQmiWlPM6Dz2q4Df6kGqh867A925DXBfirZo3Vs1ox1Nt1VAfjv-rFAOSaZgvc7y6W6U5e0AxNxN1p7WmbTA" alt="Morning Reel No. 4" class="w-11 h-11 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Morning Reel No. 4</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Arjun &amp; Tape</p>
+            </div>
+            <button type="button" aria-label="Remove from queue" class="w-8 h-8 bg-warm-ivory border border-charcoal rounded-sm flex items-center justify-center text-charcoal">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>

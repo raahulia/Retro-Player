@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RETRO PLAYER — Settings</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'slate-blue': '#829EAB',
+        'dark-blue-grey': '#354B57',
+        'warm-ivory': '#F3F0E5',
+        'cream': '#E9E4D6',
+        'charcoal': '#25313A',
+        'orange-red': '#CF563E',
+        'steel-grey': '#AABBC0',
+        'dark-accent': '#263D49',
+        'success': '#2E6F5E',
+        'on-success': '#F3F0E5',
+        'warning': '#B86B21',
+        'on-warning': '#151414',
+        'error': '#B53D2A',
+        'on-error': '#F3F0E5',
+        'light-primary': '#B5412A',
+        'light-on-primary': '#F3F0E5',
+        'light-secondary': '#354B57',
+        'light-on-secondary': '#F3F0E5',
+        'light-surface': '#F3F0E5',
+        'light-on-surface': '#25313A',
+        'light-surface-container': '#E9E4D6',
+        'light-on-surface-container': '#25313A',
+        'light-surface-panel': '#829EAB',
+        'light-on-surface-panel': '#25313A',
+        'light-outline': '#25313A',
+        'light-outline-muted': '#354B57',
+        'dark-primary': '#CF563E',
+        'dark-on-primary': '#0E1216',
+        'dark-secondary': '#829EAB',
+        'dark-on-secondary': '#25313A',
+        'dark-surface': '#25313A',
+        'dark-on-surface': '#F3F0E5',
+        'dark-surface-container': '#263D49',
+        'dark-on-surface-container': '#F3F0E5',
+        'dark-surface-panel': '#354B57',
+        'dark-on-surface-panel': '#F3F0E5',
+        'dark-outline': '#AABBC0',
+        'dark-outline-muted': '#829EAB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'key-press': '80ms',
+        'switch-toggle': '120ms',
+        'sheet-enter': '220ms',
+      },
+      transitionDelay: {
+        'key-press': '0ms',
+        'switch-toggle': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'key-press': 'ease-out',
+        'switch-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600;700&amp;family=Wix+Madefor+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-ivory text-charcoal font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-warm-ivory flex flex-col pb-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Android Status Bar -->
+    <div class="flex items-center justify-between px-4 pt-2 pb-1 bg-warm-ivory">
+      <span class="font-mono text-label-sm text-charcoal tabular-nums" data-design-text-token="label-sm">09:41</span>
+      <div class="flex items-center gap-1.5 text-charcoal">
+        <span class="material-symbols-outlined text-[15px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[15px]">wifi</span>
+        <span class="material-symbols-outlined text-[15px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Contextual Header -->
+    <header class="flex items-center justify-between px-4 py-3 border-b-2 border-charcoal bg-warm-ivory sticky top-0 z-20">
+      <a href="../home/Home.html" aria-label="Back" class="w-10 h-10 bg-cream border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+      </a>
+      <h1 class="font-headline text-headline-md text-charcoal" data-design-text-token="headline-md">Settings</h1>
+      <span class="w-10"></span>
+    </header>
+
+    <main class="flex flex-col gap-gutter-lg px-4 pt-4">
+
+      <!-- Playback -->
+      <section>
+        <h2 class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">PLAYBACK</h2>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <div class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Gapless Playback</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">Seamless transitions between tracks</p>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Gapless Playback" class="inline-flex items-center justify-end w-12 h-7 bg-dark-blue-grey border-2 border-charcoal rounded-full p-0.5"><span class="w-5 h-5 bg-orange-red border border-charcoal rounded-full"></span></button>
+          </div>
+          <div class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Crossfade</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">Off (0s)</p>
+            </div>
+            <span class="font-mono text-label-sm text-dark-blue-grey" data-design-text-token="label-sm">0.0S</span>
+          </div>
+          <div class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Resume on Headset</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">Respect Android audio focus</p>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Resume on Headset" class="inline-flex items-center justify-end w-12 h-7 bg-dark-blue-grey border-2 border-charcoal rounded-full p-0.5"><span class="w-5 h-5 bg-orange-red border border-charcoal rounded-full"></span></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Audio -->
+      <section>
+        <h2 class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">AUDIO</h2>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <a href="../equalizer/Equalizer.html" class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Equalizer</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">5-band hardware EQ · Custom preset</p>
+            </div>
+            <span class="material-symbols-outlined text-charcoal">chevron_right</span>
+          </a>
+          <div class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Audio Output</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">USB DAC Direct Mode</p>
+            </div>
+            <span class="font-mono text-label-sm text-charcoal" data-design-text-token="label-sm">96 KHZ</span>
+          </div>
+          <div class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Volume Normalization</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">ReplayGain track tags</p>
+            </div>
+            <button type="button" role="switch" aria-checked="false" aria-label="Volume Normalization" class="inline-flex items-center w-12 h-7 bg-steel-grey border-2 border-charcoal rounded-full p-0.5"><span class="w-5 h-5 bg-cream border border-charcoal rounded-full"></span></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Library -->
+      <section>
+        <h2 class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">LIBRARY</h2>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <div class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Scan Device Music</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">FLAC, WAV, MP3, OGG, M4A</p>
+            </div>
+            <button type="button" class="px-3 py-1 bg-light-primary text-light-on-primary border-2 border-charcoal rounded-sm font-label text-label-lg" data-design-text-token="label-lg">Rescan</button>
+          </div>
+          <div class="flex items-center justify-between p-3">
+            <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Excluded Folders</p>
+            <span class="font-mono text-label-sm text-dark-blue-grey" data-design-text-token="label-sm">2 FOLDERS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Appearance -->
+      <section>
+        <h2 class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">APPEARANCE</h2>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <div class="flex items-center justify-between p-3">
+            <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Theme</p>
+            <span class="font-mono text-label-sm text-charcoal" data-design-text-token="label-sm">WARM IVORY</span>
+          </div>
+          <div class="flex items-center justify-between p-3">
+            <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Accent Color</p>
+            <span class="inline-flex items-center gap-1.5 font-mono text-label-sm text-charcoal" data-design-text-token="label-sm"><span class="w-3 h-3 bg-orange-red border border-charcoal rounded-sm inline-block"></span>ORANGE RED</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Online Music & Storage -->
+      <section>
+        <h2 class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">ONLINE MUSIC &amp; STORAGE</h2>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <a href="../online-providers/OnlineProviders.html" class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Connected Providers</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">Bandcamp, SoundCloud Go</p>
+            </div>
+            <span class="material-symbols-outlined text-charcoal">chevron_right</span>
+          </a>
+          <a href="../downloads/Downloads.html" class="flex items-center justify-between p-3">
+            <div>
+              <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Storage &amp; Cache</p>
+              <p class="font-body text-body-sm text-dark-blue-grey" data-design-text-token="body-sm">42.8 GB free · 180 MB cache</p>
+            </div>
+            <span class="material-symbols-outlined text-charcoal">chevron_right</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section>
+        <h2 class="font-mono text-label-sm text-dark-blue-grey uppercase mb-2" data-design-text-token="label-sm">ABOUT</h2>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <div class="flex items-center justify-between p-3">
+            <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">App Version</p>
+            <span class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">V2.4.0-ANDROID</span>
+          </div>
+          <div class="flex items-center justify-between p-3">
+            <p class="font-title text-title-md text-charcoal" data-design-text-token="title-md">Privacy &amp; Licenses</p>
+            <span class="material-symbols-outlined text-charcoal">chevron_right</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>

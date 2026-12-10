@@ -1,0 +1,6 @@
+{
+  "name": "Retro Player",
+  "description": "A retro-industrial hybrid music player for local device audio, playlists, equalizer controls, offline downloads, and authorized online music providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

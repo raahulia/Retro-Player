@@ -1,0 +1,388 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RETRO PLAYER — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'slate-blue': '#829EAB',
+        'dark-blue-grey': '#354B57',
+        'warm-ivory': '#F3F0E5',
+        'cream': '#E9E4D6',
+        'charcoal': '#25313A',
+        'orange-red': '#CF563E',
+        'steel-grey': '#AABBC0',
+        'dark-accent': '#263D49',
+        'success': '#2E6F5E',
+        'on-success': '#F3F0E5',
+        'warning': '#B86B21',
+        'on-warning': '#151414',
+        'error': '#B53D2A',
+        'on-error': '#F3F0E5',
+        'light-primary': '#B5412A',
+        'light-on-primary': '#F3F0E5',
+        'light-secondary': '#354B57',
+        'light-on-secondary': '#F3F0E5',
+        'light-surface': '#F3F0E5',
+        'light-on-surface': '#25313A',
+        'light-surface-container': '#E9E4D6',
+        'light-on-surface-container': '#25313A',
+        'light-surface-panel': '#829EAB',
+        'light-on-surface-panel': '#25313A',
+        'light-outline': '#25313A',
+        'light-outline-muted': '#354B57',
+        'dark-primary': '#CF563E',
+        'dark-on-primary': '#0E1216',
+        'dark-secondary': '#829EAB',
+        'dark-on-secondary': '#25313A',
+        'dark-surface': '#25313A',
+        'dark-on-surface': '#F3F0E5',
+        'dark-surface-container': '#263D49',
+        'dark-on-surface-container': '#F3F0E5',
+        'dark-surface-panel': '#354B57',
+        'dark-on-surface-panel': '#F3F0E5',
+        'dark-outline': '#AABBC0',
+        'dark-outline-muted': '#829EAB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'key-press': '80ms',
+        'switch-toggle': '120ms',
+        'sheet-enter': '220ms',
+      },
+      transitionDelay: {
+        'key-press': '0ms',
+        'switch-toggle': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'key-press': 'ease-out',
+        'switch-toggle': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600;700&amp;family=Wix+Madefor+Display:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-warm-ivory text-charcoal font-body antialiased">
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-warm-ivory flex flex-col relative pb-[148px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Android Status Bar -->
+    <div class="flex items-center justify-between px-4 pt-2 pb-1 bg-warm-ivory">
+      <span class="font-mono text-label-sm text-charcoal tabular-nums" data-design-text-token="label-sm">09:41</span>
+      <div class="flex items-center gap-1.5 text-charcoal">
+        <span class="material-symbols-outlined text-[15px]">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-[15px]">wifi</span>
+        <span class="material-symbols-outlined text-[15px]">battery_full</span>
+      </div>
+    </div>
+
+    <!-- Shared Top App Bar -->
+    <header class="flex items-center justify-between px-4 py-3 border-b-2 border-charcoal bg-warm-ivory sticky top-0 z-20">
+      <div class="flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-orange-red border border-charcoal inline-block"></span>
+        <span class="font-headline text-headline-md text-charcoal tracking-tight" data-design-text-token="headline-md">RETRO PLAYER</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="../downloads/Downloads.html" aria-label="Offline Downloads" class="inline-flex items-center justify-center w-10 h-10 bg-cream text-charcoal border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] active:translate-y-[1px]">
+          <span class="material-symbols-outlined text-[20px]">offline_pin</span>
+        </a>
+        <a href="../settings/Settings.html" aria-label="Settings" class="inline-flex items-center justify-center w-10 h-10 bg-cream text-charcoal border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] active:translate-y-[1px]">
+          <span class="material-symbols-outlined text-[20px]">settings</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex flex-col gap-gutter-lg px-4 pt-4">
+
+      <!-- Greeting & Hardware Status -->
+      <section class="flex items-center justify-between">
+        <div>
+          <p class="font-mono text-label-sm text-dark-blue-grey uppercase" data-design-text-token="label-sm">DECK 01 · READY</p>
+          <h1 class="font-headline text-display-lg-mobile text-charcoal" data-design-text-token="display-lg-mobile">Good Morning, Arif</h1>
+        </div>
+        <a href="../equalizer/Equalizer.html" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cream border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A]">
+          <span class="w-2 h-2 rounded-full bg-orange-red"></span>
+          <span class="font-mono text-label-sm text-charcoal" data-design-text-token="label-sm">EQ ON</span>
+        </a>
+      </section>
+
+      <!-- Featured Vintage Audio Deck Panel -->
+      <section class="bg-slate-blue border-2 border-charcoal rounded-lg p-3 shadow-[0_4px_0_#25313A]">
+        <div class="border border-charcoal rounded-md p-3 bg-slate-blue">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-charcoal"></span>
+              <span class="font-mono text-label-sm text-charcoal uppercase" data-design-text-token="label-sm">FEATURED SESSION · TAPE A</span>
+            </div>
+            <span class="px-2 py-0.5 bg-dark-blue-grey text-warm-ivory font-mono text-label-sm rounded-sm border border-charcoal" data-design-text-token="label-sm">24-BIT FLAC</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <a href="../now-playing/NowPlaying.html" class="w-24 h-24 shrink-0 border-2 border-charcoal rounded-md overflow-hidden bg-cream shadow-[0_2px_0_#25313A]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC3U4uuDq7OYnHG4MD-0IezbabOR6RZLkH_jSFdBvxUbUFBn3BMGLmUpRtYZq4wGMEVGmTgSwvX9s-4rqnXuObNwr6ENBmMS_Dz5AylU6_OxyifwBQHpXsgsTRnUjye0I80mEzIq3o5bQrZ8krrY-_bWb3ihjobfGvUrpbYfMUd2cPdhovL3vKyyGz1Dwp2QawHHAVM1PloSCNJ7SKADwti5MjfDFGDYhjd2vE1VcpMPyXIcEvjomB_2769oA" alt="Analog Sunset" class="w-full h-full object-cover">
+            </a>
+            <div class="flex-1 min-w-0">
+              <h2 class="font-headline text-headline-md text-charcoal truncate" data-design-text-token="headline-md">Analog Sunset</h2>
+              <p class="font-body text-body-md text-charcoal truncate" data-design-text-token="body-md">Kaito &amp; The Tapeheads</p>
+              <p class="font-mono text-label-sm text-charcoal mt-1 tabular-nums" data-design-text-token="label-sm">11 TRACKS · 46:12</p>
+              <div class="flex items-center gap-2 mt-2.5">
+                <a href="../now-playing/NowPlaying.html" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-light-primary text-light-on-primary border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A]">
+                  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Resume</span>
+                </a>
+                <a href="../album-details/AlbumDetails.html" class="inline-flex items-center justify-center px-3 py-1.5 bg-cream text-charcoal border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A]">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Inspect</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Shortcuts: Local Library & Online Discovery -->
+      <section class="grid grid-cols-2 gap-3">
+        <a href="../library/Library.html" class="flex items-center gap-3 p-3 bg-cream border-2 border-charcoal rounded-lg shadow-[0_3px_0_#25313A] active:translate-y-[2px]">
+          <div class="w-10 h-10 shrink-0 bg-dark-blue-grey text-warm-ivory border-2 border-charcoal rounded-DEFAULT flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">sd_storage</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Local Files</p>
+            <p class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">482 TRACKS</p>
+          </div>
+        </a>
+        <a href="../online-providers/OnlineProviders.html" class="flex items-center gap-3 p-3 bg-cream border-2 border-charcoal rounded-lg shadow-[0_3px_0_#25313A] active:translate-y-[2px]">
+          <div class="w-10 h-10 shrink-0 bg-slate-blue text-charcoal border-2 border-charcoal rounded-DEFAULT flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">podcasts</span>
+          </div>
+          <div class="min-w-0">
+            <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Providers</p>
+            <p class="font-mono text-label-sm text-dark-blue-grey" data-design-text-token="label-sm">2 LINKED</p>
+          </div>
+        </a>
+      </section>
+
+      <!-- Continue Listening -->
+      <section>
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-headline text-headline-md text-charcoal" data-design-text-token="headline-md">Continue Listening</h2>
+          <a href="../library/Library.html" class="font-mono text-label-sm text-dark-blue-grey underline" data-design-text-token="label-sm">VIEW ALL</a>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <a href="../album-details/AlbumDetails.html" class="bg-cream border-2 border-charcoal rounded-lg p-2.5 shadow-[0_3px_0_#25313A]">
+            <div class="border-2 border-charcoal rounded-sm overflow-hidden aspect-square mb-2 bg-steel-grey">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbl7DRX00QoqzBRJKuBpi-yIIOiTn_XJQZpNa5ewCuIZs5FjCGoBpwsyQLIWmxtEP9ONOZrRYUdNiDxqAYBTzRKvJ7loj2mXFqeg1Zxskz8vQh5jgtcdZLoTHcSM4RSP8mPGSdLWVAP9g-6T6tYNyIS8u-iWUQfl7CVoapJ4rYNLWvToq-TvWQH26zfM3BGpm4_7mCtZn6VMgahsLP1T9QzlELzcxf6z_xKj7i2brlftWpk3v7TGKfDJnB" alt="Padma River Echoes" class="w-full h-full object-cover">
+            </div>
+            <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Padma Echoes</p>
+            <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Shafin Collective</p>
+            <div class="mt-2 h-1.5 bg-steel-grey border border-charcoal rounded-full overflow-hidden">
+              <div class="h-full w-3/4 bg-orange-red"></div>
+            </div>
+          </a>
+          <a href="../album-details/AlbumDetails.html" class="bg-cream border-2 border-charcoal rounded-lg p-2.5 shadow-[0_3px_0_#25313A]">
+            <div class="border-2 border-charcoal rounded-sm overflow-hidden aspect-square mb-2 bg-steel-grey">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPSoHhQE7YN1jWCO0oWCxLs79n6oA_0TFDE0H_YciEbqpJVGmRfVhRBVqWNcFqGhhDjefXOsE9bHPe7hHeKRoYFurKUxIQwUzkNqFD-QfMWpG_zZJ0QJXd_RBWXNdcCTqutZuuKtuqQ-UfrFhfBXDasHdb621QKLfoWoTLE5hPLGusu_XgpLvuOrb2MHf9ralpHc374Z78J0znZ83jU8j_SD6DBrFeh7X4Ahcg4_gCwnhnRreCzpWHd32D" alt="Ceramic Loops" class="w-full h-full object-cover">
+            </div>
+            <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Ceramic Loops</p>
+            <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Nora Vance</p>
+            <div class="mt-2 h-1.5 bg-steel-grey border border-charcoal rounded-full overflow-hidden">
+              <div class="h-full w-1/3 bg-orange-red"></div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Recently Played -->
+      <section>
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-headline text-headline-md text-charcoal" data-design-text-token="headline-md">Recently Played</h2>
+          <span class="font-mono text-label-sm text-dark-blue-grey" data-design-text-token="label-sm">LOCAL + AUTH</span>
+        </div>
+        <div class="flex flex-col gap-2">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-3 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBK1wKaUIbGLBsyz_Fx5NLSyIEnfI1IQiU0PJjAargqxHY2jYPfsl58XmtwbOJI8RACg3Z5UnQBhFAEeQniN4VhlJsKsUWB1yufDKecoeLWxF4LaMyqFCT9b93jxoIUzQSh1Q6mQW8N9DsYUGLgSBlMVB4uiJHM_CqE0dWsMAENxBgLKC8d6_Qr69ntfs9VRM2NyrMSP9DQCCCsefMoYilFwbA2icovg_UJEWPnjOzLPmTKWk6hLmTQCh4" alt="Blue Steel Quartet" class="w-12 h-12 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Brass &amp; Concrete</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Miles &amp; Co. · Local FLAC</p>
+            </div>
+            <span class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">05:14</span>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-3 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqC4DldjqhInsrZ-XZcBzNg6XzyJAmC2nQjfRM-hHccjV4OFFlod6Vv4tLdPw5uM3M_QzXHM8M0UTnDWslv_phuxSr9ZuCVn9xtBd-nzd-kbC4biYbgbVnBJnsmCJJjuvpo5SamO3OXRyxeX0bU9iWURehoOOMNtcaOc2bXHAQmiWlPM6Dz2q4Df6kGqh867A925DXBfirZo3Vs1ox1Nt1VAfjv-rFAOSaZgvc7y6W6U5e0AxNxN1p7WmbTA" alt="Warm Ivory Sessions" class="w-12 h-12 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Morning Reel No. 4</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Arjun &amp; Tape · Bandcamp</p>
+            </div>
+            <span class="font-mono text-label-sm text-dark-blue-grey tabular-nums" data-design-text-token="label-sm">03:49</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Favorite Playlists -->
+      <section>
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-headline text-headline-md text-charcoal" data-design-text-token="headline-md">Favorite Playlists</h2>
+          <a href="../playlist-details/PlaylistDetails.html" class="font-mono text-label-sm text-dark-blue-grey underline" data-design-text-token="label-sm">OPEN</a>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <a href="../playlist-details/PlaylistDetails.html" class="p-3 bg-dark-blue-grey text-warm-ivory border-2 border-charcoal rounded-lg shadow-[0_3px_0_#25313A]">
+            <span class="font-mono text-label-sm text-steel-grey" data-design-text-token="label-sm">24 TRACKS</span>
+            <p class="font-title text-title-md text-warm-ivory mt-1 truncate" data-design-text-token="title-md">Late Night Tape</p>
+            <p class="font-body text-body-sm text-steel-grey mt-0.5" data-design-text-token="body-sm">1h 38m · Offline</p>
+          </a>
+          <a href="../playlist-details/PlaylistDetails.html" class="p-3 bg-cream text-charcoal border-2 border-charcoal rounded-lg shadow-[0_3px_0_#25313A]">
+            <span class="font-mono text-label-sm text-dark-blue-grey" data-design-text-token="label-sm">18 TRACKS</span>
+            <p class="font-title text-title-md text-charcoal mt-1 truncate" data-design-text-token="title-md">Dhaka Acoustic</p>
+            <p class="font-body text-body-sm text-dark-blue-grey mt-0.5" data-design-text-token="body-sm">1h 12m · Local</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Recommended Artists & Online Discovery -->
+      <section>
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-headline text-headline-md text-charcoal" data-design-text-token="headline-md">Recommended Artists</h2>
+          <a href="../explore/Explore.html" class="font-mono text-label-sm text-dark-blue-grey underline" data-design-text-token="label-sm">EXPLORE</a>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <a href="../artist-details/ArtistDetails.html" class="flex items-center gap-2.5 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC95fJ_jPKbAvA4sglgYeuFhBXIAo8onGzNKI7QT2fELTpp8_ZD5dRvz6Nq4CPDWE-nSIRSD-0D4Kpgb0FQT2LufnvHDIamYFGeNF3yn1cjykx4IfS4EdIl54JUNzD4iRxEyrG_fFHoRFofLMcDHVCut26Q1PcvwtqtLyv6M_ettUz2bpWnO_gQn58FoZLCuS4y_shUx3oTlAM3as2WJ98IMRRZ6Vmo0ZXm4xW576Dev--FZtdmuhyWkocxzDAS" alt="Nora Vance" class="w-11 h-11 rounded-full border-2 border-charcoal object-cover shrink-0">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Nora Vance</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Indie Synth</p>
+            </div>
+          </a>
+          <a href="../artist-details/ArtistDetails.html" class="flex items-center gap-2.5 p-2.5 bg-cream border-2 border-charcoal rounded-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpDAXHQhp1S4m2wiOonwKHdQZU7T_UmgmMB0aU8Uwm1EaLI9xD1mcq1lZzWY0_zWfR-JjWpXxLaJHiYd0XtI6GKkZT31LIgObqbSxch2VhQCA1wxyo-Ximt-6IJEH3l7qPgqMKpDU66mOm9Rv7Z6o7am4pC38Plz-5xLCMKjSYJxHsycsH8lMddrnvMHBHPxxFj0AnMZuiP-70E5-5I-QWSmqqRp9UUdGQ-ZG_OBr3wREOEOG3vlamTDQab0LxYGY" alt="Shafin" class="w-11 h-11 rounded-full border-2 border-charcoal object-cover shrink-0">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Shafin</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Bangla Folk</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Recently Added Songs -->
+      <section>
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-headline text-headline-md text-charcoal" data-design-text-token="headline-md">Recently Added</h2>
+          <span class="font-mono text-label-sm text-dark-blue-grey" data-design-text-token="label-sm">TODAY</span>
+        </div>
+        <div class="bg-cream border-2 border-charcoal rounded-lg divide-y divide-steel-grey">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center justify-between px-3 py-2.5">
+            <div class="min-w-0 pr-3">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Rotary Dial 1979</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+            </div>
+            <span class="px-2 py-0.5 bg-warm-ivory border border-charcoal rounded-sm font-mono text-label-sm text-charcoal" data-design-text-token="label-sm">LOCAL</span>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex items-center justify-between px-3 py-2.5">
+            <div class="min-w-0 pr-3">
+              <p class="font-title text-title-md text-charcoal truncate" data-design-text-token="title-md">Monsoon Harmonium</p>
+              <p class="font-body text-body-sm text-dark-blue-grey truncate" data-design-text-token="body-sm">Shafin Collective</p>
+            </div>
+            <span class="px-2 py-0.5 bg-slate-blue border border-charcoal rounded-sm font-mono text-label-sm text-charcoal" data-design-text-token="label-sm">ONLINE</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Persistent Mini-Player + Bottom Navigation -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30">
+      <!-- Mini-Player -->
+      <div class="bg-dark-blue-grey text-warm-ivory border-t-2 border-charcoal relative">
+        <div class="h-1 w-full bg-dark-accent">
+          <div class="h-full w-3/5 bg-orange-red"></div>
+        </div>
+        <div class="flex items-center justify-between px-3 py-2 gap-2.5">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-2.5 flex-1 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBC3U4uuDq7OYnHG4MD-0IezbabOR6RZLkH_jSFdBvxUbUFBn3BMGLmUpRtYZq4wGMEVGmTgSwvX9s-4rqnXuObNwr6ENBmMS_Dz5AylU6_OxyifwBQHpXsgsTRnUjye0I80mEzIq3o5bQrZ8krrY-_bWb3ihjobfGvUrpbYfMUd2cPdhovL3vKyyGz1Dwp2QawHHAVM1PloSCNJ7SKADwti5MjfDFGDYhjd2vE1VcpMPyXIcEvjomB_2769oA" alt="Midnight Transistor" class="w-11 h-11 rounded-sm border-2 border-charcoal object-cover shrink-0">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-warm-ivory truncate" data-design-text-token="title-md">Midnight Transistor</p>
+              <p class="font-body text-body-sm text-steel-grey truncate" data-design-text-token="body-sm">Kaito &amp; The Tapeheads</p>
+            </div>
+          </a>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" aria-label="Pause" class="w-10 h-10 bg-light-primary text-light-on-primary border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+            </button>
+            <button type="button" aria-label="Next track" class="w-10 h-10 bg-cream text-charcoal border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A] flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]">skip_next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation -->
+      <nav aria-label="Primary" class="bg-cream border-t-2 border-charcoal px-2 py-2 grid grid-cols-4 gap-1.5">
+        <a href="../home/Home.html" aria-current="page" class="flex flex-col items-center justify-center py-1.5 bg-dark-blue-grey text-warm-ivory border-2 border-charcoal rounded-DEFAULT shadow-[0_2px_0_#25313A]">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+          <span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../explore/Explore.html" class="flex flex-col items-center justify-center py-1.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT">
+          <span class="material-symbols-outlined text-[20px]">explore</span>
+          <span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Explore</span>
+        </a>
+        <a href="../search/Search.html" class="flex flex-col items-center justify-center py-1.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+          <span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Search</span>
+        </a>
+        <a href="../library/Library.html" class="flex flex-col items-center justify-center py-1.5 bg-warm-ivory text-charcoal border-2 border-charcoal rounded-DEFAULT">
+          <span class="material-symbols-outlined text-[20px]">library_music</span>
+          <span class="font-mono text-label-sm mt-0.5" data-design-text-token="label-sm">Library</span>
+        </a>
+      </nav>
+    </div>
+
+  </div>
+
+
+</body></html>
